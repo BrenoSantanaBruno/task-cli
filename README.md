@@ -14,7 +14,6 @@ go build -o task-cli .
 # or
 make build
 
-project-url: https://github.com/BrenoSantanaBruno/task-cli
 ````
 ### Commands:
 task-cli add "Task description" - Add a new task
@@ -22,3 +21,6 @@ task-cli list - List all tasks
 task-cli done <task_id> - Mark a task as done
 task-cli delete <task_id> - Delete a task
 task-cli help - Show help information
+
+Sponsored by [roadmap.sh](https://roadmap.sh) - Create beautiful roadmaps for your projects.
+https://roadmap.sh/projects/task-tracker
